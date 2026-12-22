@@ -1,0 +1,52 @@
+name: Build & Test iOS App (macOS)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available | head -n 25
+
+      - name: Run M-Pesa SMS Parser Unit Tests
+        run: |
+          DESTINATION=$(xcrun simctl list devices available iPhone | grep -m1 -oE '[0-9A-F-]{36}')
+          xcodebuild test \
+            -project MpesaTracker.xcodeproj \
+            -scheme MpesaTracker \
+            -destination "platform=iOS Simulator,id=${DESTINATION}" \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Build Unsigned iOS App Archive
+        run: |
+          xcodebuild build \
+            -project MpesaTracker.xcodeproj \
+            -scheme MpesaTracker \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package Unsigned IPA (for AltStore / Sideloadly / Xcode Re-Sign)
+        run: |
+          mkdir -p Payload
+          cp -r build/Build/Products/Release-iphoneos/MpesaTracker.app Payload/
+          zip -r MpesaTracker-unsigned.ipa Payload
+
+      - name: Upload Unsigned IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MpesaTracker-unsigned-ipa
+          path: MpesaTracker-unsigned.ipa

@@ -1,0 +1,417 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* MpesaTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* MpesaTrackerApp.swift */; };
+		AA0000020000000000000001 /* MpesaModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000001 /* MpesaModels.swift */; };
+		AA0000030000000000000001 /* CategoryClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000030000000000000001 /* CategoryClassifier.swift */; };
+		AA0000040000000000000001 /* MpesaSMSParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000001 /* MpesaSMSParser.swift */; };
+		AA0000050000000000000001 /* TransactionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000001 /* TransactionStore.swift */; };
+		AA0000060000000000000001 /* SampleMpesaData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000001 /* SampleMpesaData.swift */; };
+		AA0000070000000000000001 /* LogMpesaSMSIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000001 /* LogMpesaSMSIntent.swift */; };
+		AA0000080000000000000001 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000001 /* MainTabView.swift */; };
+		AA0000090000000000000001 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000001 /* DashboardView.swift */; };
+		AA0000100000000000000001 /* TransactionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000100000000000000001 /* TransactionsListView.swift */; };
+		AA0000110000000000000001 /* BudgetsInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000110000000000000001 /* BudgetsInsightsView.swift */; };
+		AA0000120000000000000001 /* SMSSyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000120000000000000001 /* SMSSyncView.swift */; };
+		AA0000130000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000130000000000000001 /* Assets.xcassets */; };
+		AA0000140000000000000001 /* MpesaSMSParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000140000000000000001 /* MpesaSMSParserTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC0000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FF0000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD0000010000000000000001;
+			remoteInfo = MpesaTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000001 /* MpesaTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MpesaTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000002 /* MpesaTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MpesaTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000010000000000000001 /* MpesaTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MpesaTrackerApp.swift; sourceTree = "<group>"; };
+		BB0000020000000000000001 /* MpesaModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MpesaModels.swift; sourceTree = "<group>"; };
+		BB0000030000000000000001 /* CategoryClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryClassifier.swift; sourceTree = "<group>"; };
+		BB0000040000000000000001 /* MpesaSMSParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MpesaSMSParser.swift; sourceTree = "<group>"; };
+		BB0000050000000000000001 /* TransactionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionStore.swift; sourceTree = "<group>"; };
+		BB0000060000000000000001 /* SampleMpesaData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleMpesaData.swift; sourceTree = "<group>"; };
+		BB0000070000000000000001 /* LogMpesaSMSIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogMpesaSMSIntent.swift; sourceTree = "<group>"; };
+		BB0000080000000000000001 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		BB0000090000000000000001 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		BB0000100000000000000001 /* TransactionsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsListView.swift; sourceTree = "<group>"; };
+		BB0000110000000000000001 /* BudgetsInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetsInsightsView.swift; sourceTree = "<group>"; };
+		BB0000120000000000000001 /* SMSSyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMSSyncView.swift; sourceTree = "<group>"; };
+		BB0000130000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0000140000000000000001 /* MpesaSMSParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MpesaSMSParserTests.swift; sourceTree = "<group>"; };
+		BB0000150000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE0000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GG0000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GG0000020000000000000001 /* MpesaTracker */,
+				GG0000080000000000000001 /* MpesaTrackerTests */,
+				GG0000090000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GG0000020000000000000001 /* MpesaTracker */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* MpesaTrackerApp.swift */,
+				BB0000150000000000000001 /* Info.plist */,
+				BB0000130000000000000001 /* Assets.xcassets */,
+				GG0000030000000000000001 /* Models */,
+				GG0000040000000000000001 /* Services */,
+				GG0000050000000000000001 /* Intents */,
+				GG0000060000000000000001 /* Views */,
+			);
+			path = MpesaTracker;
+			sourceTree = "<group>";
+		};
+		GG0000030000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000020000000000000001 /* MpesaModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GG0000040000000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000030000000000000001 /* CategoryClassifier.swift */,
+				BB0000040000000000000001 /* MpesaSMSParser.swift */,
+				BB0000050000000000000001 /* TransactionStore.swift */,
+				BB0000060000000000000001 /* SampleMpesaData.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GG0000050000000000000001 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000070000000000000001 /* LogMpesaSMSIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		GG0000060000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000080000000000000001 /* MainTabView.swift */,
+				BB0000090000000000000001 /* DashboardView.swift */,
+				BB0000100000000000000001 /* TransactionsListView.swift */,
+				BB0000110000000000000001 /* BudgetsInsightsView.swift */,
+				BB0000120000000000000001 /* SMSSyncView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		GG0000080000000000000001 /* MpesaTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000140000000000000001 /* MpesaSMSParserTests.swift */,
+			);
+			path = MpesaTrackerTests;
+			sourceTree = "<group>";
+		};
+		GG0000090000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000001 /* MpesaTracker.app */,
+				BB0000000000000000000002 /* MpesaTrackerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD0000010000000000000001 /* MpesaTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = HH0000020000000000000001 /* Build configuration list for PBXNativeTarget "MpesaTracker" */;
+			buildPhases = (
+				EE0000030000000000000001 /* Sources */,
+				EE0000010000000000000001 /* Frameworks */,
+				EE0000040000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MpesaTracker;
+			productName = MpesaTracker;
+			productReference = BB0000000000000000000001 /* MpesaTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DD0000020000000000000001 /* MpesaTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = HH0000030000000000000001 /* Build configuration list for PBXNativeTarget "MpesaTrackerTests" */;
+			buildPhases = (
+				EE0000050000000000000001 /* Sources */,
+				EE0000020000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC0000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = MpesaTrackerTests;
+			productName = MpesaTrackerTests;
+			productReference = BB0000000000000000000002 /* MpesaTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FF0000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					DD0000010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					DD0000020000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = DD0000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = HH0000010000000000000001 /* Build configuration list for PBXProject "MpesaTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GG0000010000000000000001;
+			productRefGroup = GG0000090000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD0000010000000000000001 /* MpesaTracker */,
+				DD0000020000000000000001 /* MpesaTrackerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE0000040000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000130000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE0000030000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* MpesaTrackerApp.swift in Sources */,
+				AA0000020000000000000001 /* MpesaModels.swift in Sources */,
+				AA0000030000000000000001 /* CategoryClassifier.swift in Sources */,
+				AA0000040000000000000001 /* MpesaSMSParser.swift in Sources */,
+				AA0000050000000000000001 /* TransactionStore.swift in Sources */,
+				AA0000060000000000000001 /* SampleMpesaData.swift in Sources */,
+				AA0000070000000000000001 /* LogMpesaSMSIntent.swift in Sources */,
+				AA0000080000000000000001 /* MainTabView.swift in Sources */,
+				AA0000090000000000000001 /* DashboardView.swift in Sources */,
+				AA0000100000000000000001 /* TransactionsListView.swift in Sources */,
+				AA0000110000000000000001 /* BudgetsInsightsView.swift in Sources */,
+				AA0000120000000000000001 /* SMSSyncView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE0000050000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000140000000000000001 /* MpesaSMSParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC0000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DD0000010000000000000001 /* MpesaTracker */;
+			targetProxy = CC0000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		II0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		II0000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		II0000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MpesaTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mpesapulse.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		II0000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MpesaTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mpesapulse.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		II0000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mpesapulse.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MpesaTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MpesaTracker";
+			};
+			name = Debug;
+		};
+		II0000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mpesapulse.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MpesaTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MpesaTracker";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		HH0000010000000000000001 /* Build configuration list for PBXProject "MpesaTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				II0000010000000000000001 /* Debug */,
+				II0000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		HH0000020000000000000001 /* Build configuration list for PBXNativeTarget "MpesaTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				II0000030000000000000001 /* Debug */,
+				II0000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		HH0000030000000000000001 /* Build configuration list for PBXNativeTarget "MpesaTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				II0000050000000000000001 /* Debug */,
+				II0000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FF0000010000000000000001 /* Project object */;
+}
